@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم السالم</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {font-family: 'Tajawal', sans-serif;}
+    .navbar {background-color: #1a1a1a;}
+    .navbar-brand, .nav-link, .btn-gold {color: #d4af37 !important;}
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      color: white;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+    }
+    .btn-gold {background-color: #d4af37; border: none;}
+    .btn-gold:hover {background-color: #b38e2f;}
+    .menu-img {height: 200px; object-fit: cover;}
+    .gallery-img {height: 250px; object-fit: cover; cursor: pointer; transition: transform 0.3s;}
+    .gallery-img:hover {transform: scale(1.05);}
+    footer {background-color: #1a1a1a; color: #ccc; padding: 20px 0; text-align: center;}
+    .animate__animated {visibility: visible !important;}
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">مطعم السالم</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">القائمة</a></li>
+          <li class="nav-item"><a class="nav-link" href="#booking">الحجز</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">اتصل بنا</a></li>
+        </ul>
+        <a href="#booking" class="btn btn-gold ms-3">احجز الآن</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero animateanimated animatefadeIn">
+    <h1 class="display-3 fw-bold">مرحبًا بكم في مطعم السالم</h1>
+    <p class="lead">تجربة فاخرة مستوحاة من الثقافة والذوق الرفيع</p>
+    <a href="#menu" class="btn btn-gold btn-lg mt-3">اكتشف قائمتنا</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container animateanimated animatefadeInUp">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3">من نحن</h2>
+          <h4>مطعمنا يجمع بين الحداثة والأصالة، لنقدم لكم تجربة طعام لا تُنسى. نركز على الجودة العالية والخدمة المميزة بأجواء راقية وأنيقة.</h4>
+        </div>
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80" class="img-fluid rounded-3 shadow" alt="المطعم">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-5 bg-light">
+    <div class="container animateanimated animatefadeInUp">
+      <h2 class="fw-bold text-center mb-5">قائمتنا</h2>
+      <ul class="nav nav-tabs justify-content-center mb-4" id="menuTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#starters">المقبلات</button>
+          </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#main">الأطباق الرئيسية</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#desserts">الحلويات</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#drinks">المشروبات</button>
+        </li>
+      </ul>
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="starters">
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top menu-img" alt="سلطة">
+                <div class="card-body">
+                  <h5 class="card-title">سلطة خضراء</h5>
+                  <p class="card-text">خليط طازج من الخضروات مع صلصة خاصة</p>
+                  <p class="fw-bold">$8</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1619869591528-080e2124de44?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGFwcGV0aXplcnN8ZW58MHx8MHx8fDA%3D" class="card-img-top menu-img" alt="سلطة">
+                <div class="card-body">
+                  <h5 class="card-title">تشيكن وينجز</h5>
+                  <p class="card-text">أجنحة دجاج مقلية مع صلصة حارة</p>
+                  <p class="fw-bold">$12</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://media.istockphoto.com/id/1278098161/photo/cooked-organic-hard-boiled-eggs.webp?a=1&b=1&s=612x612&w=0&k=20&c=rbWY-SisdlO8tPMZnw4zg6aB1UUamX27DNOZL3zfIA8=" class="card-img-top menu-img" alt="سلطة">
+                <div class="card-body">
+                  <h5 class="card-title">حمص بالطحينة</h5>
+                  <p class="card-text">حمص مهروس مع طحينة و عصير ليمون</p>
+                  <p class="fw-bold">$8</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="main">
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" class="card-img-top menu-img" alt="ستيك">
+                <div class="card-body">
+                  <h5 class="card-title">ستيك فاخر</h5>
+                  <p class="card-text">لحم بقري طري مشوي على الفحم</p>
+                  <p class="fw-bold">$25</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cGl6emF8ZW58MHx8MHx8fDA%3D" class="card-img-top menu-img" alt="ستيك">
+                <div class="card-body">
+                  <h5 class="card-title">بيتزا مارجريتا</h5>
+                  <p class="card-text">بيتزا بسيطة مع صلصة الطماطم و الجبن و الريحان</p>
+                  <p class="fw-bold">$23</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Zm9vZHxlbnwwfHwwfHx8MA%3D%3D" class="card-img-top menu-img" alt="ستيك">
+                <div class="card-body">
+                  <h5 class="card-title">ستيك أنجوس فاخر</h5>
+                  <p class="card-text">قطع لحم أنجوس مشوية مع صوص الفلفل الأسود.</p>
+                  <p class="fw-bold">$35</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="desserts">
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2FrZXxlbnwwfHwwfHx8MA%3D%3D" class="card-img-top menu-img" alt="تشيز كيك">
+                <div class="card-body">
+                  <h5 class="card-title">تشيز كيك</h5>
+                  <p class="card-text">حلوى كريمية لذيذة مع صوص الفراولة</p>
+                  <p class="fw-bold">$10</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1505976378723-9726b54e9bb9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGNha2V8ZW58MHx8MHx8fDA%3D" class="card-img-top menu-img" alt="تشيز كيك">
+                <div class="card-body">
+                  <h5 class="card-title">تشيز كيك توت</h5>
+                  <p class="card-text">كيك كريمي مع توت موسمي طازج.</p>
+                  <p class="fw-bold">$12</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNha2V8ZW58MHx8MHx8fDA%3D" class="card-img-top menu-img" alt="تشيز كيك">
+                <div class="card-body">
+                  <h5 class="card-title">كريم بروليه</h5>
+                  <p class="card-text">قوام مخملي وطبقة كراميل مقرمشة.</p>
+                  <p class="fw-bold">$14</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+          <div class="tab-pane fade" id="drinks">
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1607656311408-1e4cfe2bd9fc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGFsY29ob2x8ZW58MHx8MHx8fDA%3D" class="card-img-top menu-img" alt="تشيز كيك">
+                <div class="card-body">
+                  <h5 class="card-title">نبيذ مختار</h5>
+                  <p class="card-text">تشكيلة منتقاة لتتناسق مع الأطباق.</p>
+                  <p class="fw-bold">$20</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8ZHJpbmtzfGVufDB8fDB8fHww" class="card-img-top menu-img" alt="تشيز كيك">
+                <div class="card-body">
+                  <h5 class="card-title">كوكتيل فواكه</h5>
+                  <p class="card-text">منعش بنكهات فواكه موسمية.</p>
+                  <p class="fw-bold">$15</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm">
+                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDR8fGNvZmZlZXxlbnwwfHwwfHx8MA%3D%3D" class="card-img-top menu-img" alt="تشيز كيك">
+                <div class="card-body">
+                  <h5 class="card-title">قهوة مختصة</h5>
+                  <p class="card-text">تحميص فاخر مع نكهات متوازنة.</p>
+                  <p class="fw-bold">$8</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking & Contact Section -->
+  <section id="booking" class="py-5">
+    <div class="container animateanimated animatefadeInUp">
+      <h2 class="fw-bold text-center mb-4">الحجز والتواصل</h2>
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <form>
+            <input type="text" class="form-control mb-3" placeholder="الاسم الكامل" required>
+            <input type="tel" class="form-control mb-3" placeholder="رقم الهاتف" required>
+            <input type="date" class="form-control mb-3" required>
+            <input type="time" class="form-control mb-3" required>
+            <input type="number" class="form-control mb-3" placeholder="عدد الأشخاص" required>
+            <button type="submit" class="btn btn-gold w-100">تأكيد الحجز</button>
+          </form>
+        </div>
+   <section id="contact" div class="col-md-6">
+          <h5>معلومات الاتصال</h5>
+          <p>العنوان: مصياف - محافظة حماة - سوريا</p>
+          <p>الهاتف: +963 944 123 456</p>
+          <p>البريد: alsalem@restaurant.com</p>
+          <p>ساعات العمل: 12:00 ظهراً - 12:00 منتصف الليل</p>
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3330.6049935296936!2d36.345!3d35.058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1523f9c0d76b8a45%3A0x8b5c1b4ad8e8a61!2z2YXZhtiq2Yog2KfZhNis2YrYp9ix!5e0!3m2!1sar!2s!4v1692799999999!5m2!1sar!2s" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </section>
+  <!-- Gallery -->
+  <section id="gallery" class="py-5 bg-light">
+    <div class="container animateanimated animatefadeInUp">
+      <h2 class="fw-bold text-center mb-4">معرض الصور</h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" class="gallery-img rounded-3 shadow w-100" alt="ديكور المطعم">
+        </div>
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=800&q=80" class="gallery-img rounded-3 shadow w-100" alt="طاولة طعام">
+        </div>
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cmVzdGF1cmFudHxlbnwwfHwwfHx8MA%3D%3D" class="gallery-img rounded-3 shadow w-100" alt="طبق مميز">
+        </div>
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHJlc3RhdXJhbnR8ZW58MHx8MHx8fDA%3D" class="gallery-img rounded-3 shadow w-100" alt="طبق مميز">
+        </div>
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzZ8fHJlc3RhdXJhbnR8ZW58MHx8MHx8fDA%3D" class="gallery-img rounded-3 shadow w-100" alt="طبق مميز">
+        </div>
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1592861956120-e524fc739696?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fHJlc3RhdXJhbnR8ZW58MHx8MHx8fDA%3D" class="gallery-img rounded-3 shadow w-100" alt="طبق مميز">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>تابعونا على</p>
+      <a href="https://www.facebook.com/ali.salem.888783" class="text-gold me-2">فيسبوك</a> |
+      <a href="https://www.instagram.com/alisalem6859?igsh=OG0xcnJ2bTlzMjBk" class="text-gold me-2">إنستغرام</a> |
+      <a href="https://www.instagram.com/alisalem6859?igsh=OG0xcnJ2bTlzMjBk" class="text-gold">تويتر</a>
+      <p class="mt-3">© 2025 جميع الحقوق محفوظة - مطعم السالم</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
